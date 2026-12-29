@@ -9,6 +9,7 @@
   <p>
     <a href="https://github.com/Adithyan12789"><img src="https://img.shields.io/badge/GitHub-Adithyan12789-111827?style=flat&logo=github&logoColor=white" alt="GitHub profile" /></a>
     <img src="https://img.shields.io/badge/Focus-Full--stack%20%7C%20AI%20%7C%20Cloud-1e3a5f?style=flat" alt="Areas of focus" />
+    <a href="https://github.com/Adithyan12789/Adithyan12789/actions/workflows/snake.yml"><img src="https://img.shields.io/github/actions/workflow/status/Adithyan12789/Adithyan12789/snake.yml?label=profile%20automation&style=flat&logo=githubactions&logoColor=white" alt="Profile automation workflow status" /></a>
   </p>
 
 </div>
@@ -69,10 +70,18 @@ I'm **Adithyan Narayanan**, a full-stack developer interested in creating reliab
   <tr>
     <td width="50%" valign="top">
       <h3>AI Legal XBRL</h3>
-      <p>Intelligent document processing and structured reporting workflows for XBRL compliance.</p>
-      <sub>AI · Document processing · XBRL</sub>
+      <p>AI-assisted legal and financial reporting workflow for extracting structured information from company documents, validating filing data and supporting XBRL form/XML conversion.</p>
+      <sub>AI · Document intelligence · Data validation · XBRL</sub>
     </td>
     <td width="50%" valign="top">
+      <h3>VortexBuy</h3>
+      <p>Completed e-commerce application featuring responsive product listings, a shopping cart and backend APIs.</p>
+      <sub>E-commerce · Frontend · Backend APIs</sub>
+      <p><a href="https://vortex-buy.vercel.app/">View live project ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>SYLEN DESIGNS</h3>
       <p>Digital design studio and web experience, with a focus on visual presentation and performance.</p>
       <sub>Next.js · Design · Web engineering</sub>
@@ -96,6 +105,16 @@ I'm **Adithyan Narayanan**, a full-stack developer interested in creating reliab
 
 </div>
 
+## Contribution journey
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Adithyan12789/Adithyan12789/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Adithyan12789/Adithyan12789/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated contribution grid snake" src="https://raw.githubusercontent.com/Adithyan12789/Adithyan12789/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</p>
+
 ## Connect
 
 <div align="center">
@@ -107,4 +126,3 @@ I'm **Adithyan Narayanan**, a full-stack developer interested in creating reliab
   <sub>Learn continuously. Build deliberately. Improve relentlessly.</sub>
 
 </div>
-
