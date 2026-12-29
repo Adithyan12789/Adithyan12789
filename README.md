@@ -16,12 +16,16 @@
 
 ## About
 
-I'm **Adithyan Narayanan**, a full-stack developer interested in creating reliable applications and understanding the infrastructure that powers them.
+👋 Hi, I'm **Adithyan Narayanan**, a full-stack developer focused on building modern, reliable web applications and exploring the systems behind them.
 
-- Developing modern web applications and backend services.
-- Exploring AI-powered applications and Qwen-based model workflows.
-- Learning cloud infrastructure, deployment, automation and observability.
-- Interested in system design, APIs, databases and distributed systems.
+My work spans full-stack engineering, AI-powered applications, agentic workflows and cloud infrastructure. I enjoy turning ideas into practical products while learning how to make the underlying systems secure, scalable and observable.
+
+- Building web applications with TypeScript, React, Next.js, Node.js and Fastify.
+- Working with PostgreSQL, Redis, MongoDB, APIs and distributed systems.
+- Experimenting with Qwen models, LLM integrations, AI agents and MCP.
+- Exploring cloud deployment, Linux, Docker, CI/CD and infrastructure monitoring.
+
+I believe in continuous learning, thoughtful engineering and building software that solves real problems.
 
 ## Technology
 
