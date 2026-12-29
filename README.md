@@ -1,14 +1,14 @@
-<!-- Adithyan Narayanan | Developer profile -->
+<!-- Adithyan Narayanan | Premium developer profile -->
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:111827,55:172554,100:164e63&text=ADITHYAN%20NARAYANAN&fontColor=F8FAFC&fontSize=38&fontAlignY=48&desc=FULL-STACK%20DEVELOPER%20%20%C2%B7%20%20AI%20%20%C2%B7%20%20CLOUD&descAlignY=75&descSize=13" width="100%" alt="Adithyan Narayanan — Full-stack developer, AI and cloud" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:0B1220,55:172554,100:155E75&text=ADITHYAN%20NARAYANAN&fontColor=F8FAFC&fontSize=40&fontAlignY=42&desc=FULL-STACK%20DEVELOPER%20%20%C2%B7%20%20AI%20%20%C2%B7%20%20CLOUD&descAlignY=68&descSize=14" width="100%" alt="Adithyan Narayanan — Full-stack developer, AI and cloud" />
 
   <p><strong>Building thoughtful software. Exploring the systems behind it.</strong></p>
 
   <p>
-    <a href="https://github.com/Adithyan12789"><img src="https://img.shields.io/badge/GitHub-Adithyan12789-1f2937?style=flat&logo=github&logoColor=white" alt="GitHub profile" /></a>
-    <img src="https://img.shields.io/badge/Focus-Full--stack%20%7C%20AI%20%7C%20Cloud-334155?style=flat" alt="Areas of focus" />
+    <a href="https://github.com/Adithyan12789"><img src="https://img.shields.io/badge/GitHub-Adithyan12789-111827?style=flat&logo=github&logoColor=white" alt="GitHub profile" /></a>
+    <img src="https://img.shields.io/badge/Focus-Full--stack%20%7C%20AI%20%7C%20Cloud-1e3a5f?style=flat" alt="Areas of focus" />
   </p>
 
 </div>
@@ -26,19 +26,19 @@ I'm **Adithyan Narayanan**, a full-stack developer interested in creating reliab
 
 **Languages**
 
-<p><img src="https://skillicons.dev/icons?i=ts,js,python,html,css&theme=light" alt="TypeScript, JavaScript, Python, HTML and CSS" /></p>
+<p><img src="https://skillicons.dev/icons?i=ts,js,python,html,css&theme=dark" alt="TypeScript, JavaScript, Python, HTML and CSS" /></p>
 
 **Frontend**
 
-<p><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=light" alt="React, Next.js, Tailwind CSS and Vite" /></p>
+<p><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite&theme=dark" alt="React, Next.js, Tailwind CSS and Vite" /></p>
 
 **Backend and data**
 
-<p><img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,mongodb,redis&theme=light" alt="Node.js, FastAPI, PostgreSQL, MongoDB and Redis" /></p>
+<p><img src="https://skillicons.dev/icons?i=nodejs,postgres,mongodb,redis&theme=dark" alt="Node.js, PostgreSQL, MongoDB and Redis" /></p>
 
 **Infrastructure and tools**
 
-<p><img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github,githubactions,prometheus,grafana&theme=light" alt="Docker, Linux, Nginx, Git, GitHub, GitHub Actions, Prometheus and Grafana" /></p>
+<p><img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github,githubactions,prometheus,grafana&theme=dark" alt="Docker, Linux, Nginx, Git, GitHub, GitHub Actions, Prometheus and Grafana" /></p>
 
 ## Current interests
 
@@ -53,17 +53,36 @@ I'm **Adithyan Narayanan**, a full-stack developer interested in creating reliab
 
 ## Selected work
 
-| Project | Focus |
-| --- | --- |
-| **CloudPulse** | AI experimentation and cloud engineering lab |
-| **SYLEN DESIGNS** | Digital design studio and web experiences |
-| **StayFlow Hub** | Application platform with Fastify and PostgreSQL |
-| **AI Legal XBRL** | Intelligent document processing and structured reporting |
-| **Paylix** | Payroll platform development and testing |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>CloudPulse</h3>
+      <p>AI and cloud lab focused on model experimentation, Qwen workflows, orchestration and deployment.</p>
+      <sub>AI · Cloud · Model experimentation</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>StayFlow Hub</h3>
+      <p>Application platform focused on security, stability and a modern Fastify + PostgreSQL backend.</p>
+      <sub>Fastify · PostgreSQL · Application engineering</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>AI Legal XBRL</h3>
+      <p>Intelligent document processing and structured reporting workflows for XBRL compliance.</p>
+      <sub>AI · Document processing · XBRL</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>SYLEN DESIGNS</h3>
+      <p>Digital design studio and web experience, with a focus on visual presentation and performance.</p>
+      <sub>Next.js · Design · Web engineering</sub>
+    </td>
+  </tr>
+</table>
 
-*Some work is private, in progress or part of professional projects; not every project has a public source repository.*
+*Selected work includes private, in-progress and professional projects. Source code is not necessarily public.*
 
-## GitHub activity
+## GitHub overview
 
 <div align="center">
 
@@ -73,7 +92,7 @@ I'm **Adithyan Narayanan**, a full-stack developer interested in creating reliab
 
   <br />
 
-  <img src="https://streak-stats.demolab.com?user=Adithyan12789&theme=github-dark-blue&hide_border=true&background=0D1117&ring=60A5FA&fire=93C5FD&currStreakLabel=93C5FD" alt="GitHub contribution streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Adithyan12789&bg_color=0D1117&color=C9D1D9&line=60A5FA&point=93C5FD&area=true&hide_border=true" alt="GitHub contribution activity" width="100%" />
 
 </div>
 
