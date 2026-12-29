@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="360" viewBox="0 0 1600 360" role="img" aria-labelledby="title desc">
+  <title id="title">Adithyan Narayanan — Full-stack developer, AI and cloud</title>
+  <desc id="desc">A premium dark navy banner with a blue monogram, subtle geometric lines and the developer's name.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080D18"/>
+      <stop offset=".58" stop-color="#101D35"/>
+      <stop offset="1" stop-color="#092B48"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset=".55" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#67E8F9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="50%" r="65%">
+      <stop offset="0" stop-color="#0E7490" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#0E7490" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#93C5FD" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1600" height="360" rx="24" fill="url(#glow)"/>
+  <rect width="1600" height="360" rx="24" fill="url(#grid)"/>
+  <path d="M0 286C230 215 330 340 570 282S970 215 1190 278s300 30 410-15" fill="none" stroke="url(#accent)" stroke-opacity=".22" stroke-width="2"/>
+  <path d="M0 310C250 240 360 355 600 305S1000 245 1230 300s280 30 370-12" fill="none" stroke="url(#accent)" stroke-opacity=".12" stroke-width="1.5"/>
+  <circle cx="1370" cy="75" r="125" fill="none" stroke="#60A5FA" stroke-opacity=".12" stroke-width="1"/>
+  <circle cx="1370" cy="75" r="92" fill="none" stroke="#60A5FA" stroke-opacity=".1" stroke-width="1"/>
+  <path d="M1320 0A125 125 0 0 1 1495 100" fill="none" stroke="url(#accent)" stroke-opacity=".6" stroke-width="2"/>
+  <g transform="translate(95 80)">
+    <path d="M15 155 92 12l77 143h-39L92 82l-38 73z" fill="#F8FAFC"/>
+    <path d="M95 155h72l-20-38h-32z" fill="url(#accent)"/>
+    <path d="M25 170c43-45 95-63 150-72" fill="none" stroke="url(#accent)" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <path d="M305 72V288" stroke="#93C5FD" stroke-opacity=".22"/>
+  <text x="365" y="151" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="66" font-weight="750" letter-spacing="1.5">ADITHYAN <tspan fill="#60A5FA">NARAYANAN</tspan></text>
+  <text x="370" y="207" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="500" letter-spacing="4">FULL-STACK DEVELOPER  ·  AI  ·  CLOUD</text>
+  <rect x="370" y="238" width="74" height="3" rx="2" fill="url(#accent)"/>
+  <text x="370" y="278" fill="#AAB9CC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" letter-spacing=".3">Building thoughtful software. Exploring the systems behind it.</text>
+  <g fill="#BAE6FD" opacity=".75">
+    <circle cx="1250" cy="100" r="2"/><circle cx="1450" cy="180" r="1.5"/><circle cx="1530" cy="65" r="2"/>
+  </g>
+  <rect x=".75" y=".75" width="1598.5" height="358.5" rx="23.25" fill="none" stroke="#94A3B8" stroke-opacity=".22" stroke-width="1.5"/>
+</svg>
