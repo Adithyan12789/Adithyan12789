@@ -41,16 +41,60 @@ I'm **Adithyan Narayanan**, a full-stack developer interested in creating reliab
 
 <p><img src="https://skillicons.dev/icons?i=docker,linux,nginx,git,github,githubactions,prometheus,grafana&theme=dark" alt="Docker, Linux, Nginx, Git, GitHub, GitHub Actions, Prometheus and Grafana" /></p>
 
-## Current interests
+## AI, models and agent engineering
 
-| Area | Exploring |
+**AI development tools**
+
+<p>
+  <a href="https://chatgpt.com/"><img src="https://img.shields.io/badge/ChatGPT-OpenAI-111827?style=flat&logo=openai&logoColor=white" alt="ChatGPT" /></a>
+  <a href="https://claude.ai/"><img src="https://img.shields.io/badge/Claude-Anthropic-3B2F2F?style=flat" alt="Claude" /></a>
+  <a href="https://cursor.com/"><img src="https://img.shields.io/badge/Cursor-AI%20IDE-111827?style=flat" alt="Cursor" /></a>
+  <a href="https://v0.app/"><img src="https://img.shields.io/badge/v0-UI%20generation-111827?style=flat" alt="v0" /></a>
+  <a href="https://huggingface.co/"><img src="https://img.shields.io/badge/Hugging%20Face-Model%20Hub-FFD21E?style=flat&logo=huggingface&logoColor=111827" alt="Hugging Face" /></a>
+  <a href="https://www.kaggle.com/"><img src="https://img.shields.io/badge/Kaggle-Experimentation-20BEFF?style=flat&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+</p>
+
+**Models and model workflows**
+
+- **Qwen3** — LLM experimentation and integration.
+- **Qwen3-VL** — vision-language model experimentation.
+- **Qwen3-4B** — lightweight model experimentation and inference workflows.
+- Hugging Face model and tokenizer ecosystem; PyTorch and Transformers.
+- GPU experimentation with Kaggle notebooks and Tesla T4 environments.
+
+**Agents and orchestration**
+
+- AI agent design, tool calling and multi-step workflows.
+- Model Context Protocol (MCP) and connecting tools to AI applications.
+- Agent orchestration and workflow automation.
+- **Temporal** — durable, long-running workflow orchestration.
+- **Guardrails** — structured output and AI response validation.
+- **TinyFish** and **MiroFish** — exploring agentic automation and AI-driven workflows.
+
+## Cloud, infrastructure and DevOps
+
+| Area | Tools and technologies |
 | --- | --- |
-| AI engineering | Qwen, LLM integration and AI workflows |
-| Backend systems | Fastify, REST APIs, GraphQL and webhooks |
-| Data platforms | PostgreSQL, Redis, ClickHouse and Elasticsearch |
-| Cloud and DevOps | Linux, Docker, CI/CD and deployment |
-| Observability | Prometheus, Grafana and system monitoring |
-| Distributed systems | Kafka, queues and asynchronous processing |
+| Cloud platforms | Oracle Cloud Infrastructure (OCI), Render, Railway, Koyeb, Vercel |
+| Compute and AI infrastructure | Linux servers, GPU experimentation, model weights and inference deployment |
+| Containers | Docker, Docker Compose |
+| Web and networking | Nginx, reverse proxy, domains, DNS and deployment configuration |
+| CI/CD and source control | Git, GitHub, GitHub Actions |
+| Databases and data systems | PostgreSQL, Neon, MongoDB, Redis, ClickHouse, Elasticsearch |
+| Queues and distributed systems | Kafka, BullMQ, Celery |
+| Monitoring and observability | Prometheus, Grafana, metrics and system monitoring |
+| Backend and API architecture | Fastify, Node.js, REST, GraphQL, webhooks |
+| Storage and infrastructure concepts | NAS, server storage, backup and infrastructure planning |
+
+## Engineering focus
+
+- Full-stack application development and backend architecture.
+- AI-assisted document processing, LLM integration and agent workflows.
+- Cloud deployment, server configuration and containerized services.
+- API design, databases, queues and distributed application patterns.
+- Monitoring, reliability, security and automation.
+
+*The technologies above represent a mix of hands-on project work, experimentation and active learning—not a claim of expert-level proficiency in every tool.*
 
 ## Selected work
 
