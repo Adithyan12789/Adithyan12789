@@ -62,9 +62,9 @@ I'm **Adithyan Narayanan**, a full-stack developer interested in creating reliab
       <sub>AI · Cloud · Model experimentation</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>StayFlow Hub</h3>
-      <p>Application platform focused on security, stability and a modern Fastify + PostgreSQL backend.</p>
-      <sub>Fastify · PostgreSQL · Application engineering</sub>
+      <h3><a href="https://github.com/Adithyan12789/stayflow-hub">StayFlow Hub</a></h3>
+      <p>Application platform focused on security, stability and a modern Next.js + Fastify + PostgreSQL architecture.</p>
+      <sub>Next.js · Fastify · PostgreSQL · tRPC</sub>
     </td>
   </tr>
   <tr>
@@ -75,9 +75,9 @@ I'm **Adithyan Narayanan**, a full-stack developer interested in creating reliab
     </td>
     <td width="50%" valign="top">
       <h3>VortexBuy</h3>
-      <p>Completed e-commerce application featuring responsive product listings, a shopping cart and backend APIs.</p>
-      <sub>E-commerce · Frontend · Backend APIs</sub>
-      <p><a href="https://vortex-buy.vercel.app/">View live project ↗</a></p>
+      <p>E-commerce platform with category and keyword search, product galleries and variants, cart, checkout, Razorpay/COD payments, account dashboard and order tracking.</p>
+      <sub>React · Vite · TypeScript · Express · MongoDB</sub>
+      <p><a href="https://vortex-buy.vercel.app/">Live application ↗</a> · <a href="https://github.com/Adithyan12789/Vortex_buy">Frontend ↗</a> · <a href="https://github.com/Adithyan12789/Vortex_Buy_Backend">Backend ↗</a></p>
     </td>
   </tr>
   <tr>
