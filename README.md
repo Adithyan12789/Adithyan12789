@@ -95,9 +95,9 @@ I'm **Adithyan Narayanan**, a full-stack developer interested in creating reliab
 
 <div align="center">
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Adithyan12789&show_icons=true&hide_border=true&bg_color=0D1117&title_color=93C5FD&icon_color=60A5FA&text_color=C9D1D9&rank_icon=github" alt="GitHub profile statistics" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Adithyan12789&show_icons=true&hide_border=true&bg_color=0D1117&title_color=93C5FD&icon_color=60A5FA&text_color=C9D1D9&rank_icon=github" alt="GitHub profile statistics" />
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adithyan12789&layout=compact&hide_border=true&bg_color=0D1117&title_color=93C5FD&text_color=C9D1D9" alt="Most used languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Adithyan12789&layout=compact&hide_border=true&bg_color=0D1117&title_color=93C5FD&text_color=C9D1D9" alt="Most used languages" />
 
   <br />
 
