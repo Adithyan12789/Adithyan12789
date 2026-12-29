@@ -32,4 +32,10 @@ jobs:
       - name: Check README links
         uses: lycheeverse/lychee-action@v2.9.0
         with:
-          args: --verbose --no-progress README.md
+          # GitHub Readme Stats is a dynamic third-party image API and can
+          # temporarily return HTTP 503. Keep checking all other README links.
+          args: >-
+            --verbose
+            --no-progress
+            --exclude '^https://github-readme-stats\.vercel\.app/'
+            README.md
