@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:0B1220,55:172554,100:155E75&text=ADITHYAN%20NARAYANAN&fontColor=F8FAFC&fontSize=40&fontAlignY=42&desc=FULL-STACK%20DEVELOPER%20%20%C2%B7%20%20AI%20%20%C2%B7%20%20CLOUD&descAlignY=68&descSize=14" width="100%" alt="Adithyan Narayanan — Full-stack developer, AI and cloud" />
+  <img src="https://raw.githubusercontent.com/Adithyan12789/Adithyan12789/main/assets/profile-banner.svg" width="100%" alt="Adithyan Narayanan — Full-stack developer, AI and cloud" />
 
   <p><strong>Building thoughtful software. Exploring the systems behind it.</strong></p>
 
